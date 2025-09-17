@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Worker Station</string>
+  <string name="facebook_app_id">28612133858435110</string>
+  <string name="fb_login_protocol_scheme">fb02cec5ee73fb8de62617d64d0f9d7877</string>
+  <string name="facebook_client_token">066d7077fa798f8b96fb0879df4e864a</string>
+ 
+</resources>
